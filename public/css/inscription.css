@@ -1,0 +1,78 @@
+.auth-badge {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 1000;
+    background: var(--badge-fond);
+    color: var(--badge-texte);
+    border: 1px solid var(--badge-bordure);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 0.8125rem;
+    box-shadow: 0 4px 12px var(--badge-ombre);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.auth-point-statut {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.point-hors-ligne {
+    background-color: var(--badge-dot-offline);
+}
+
+.auth-logo {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.auth-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    line-height: 1.2;
+}
+
+.auth-courriel {
+    color: var(--badge-email);
+    font-weight: 500;
+}
+
+.auth-bouton-deconnexion {
+    margin: 0;
+    background: transparent;
+    border: 1px solid var(--badge-logout-bordure);
+    color: var(--badge-logout-texte);
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+}
+
+.auth-bouton-deconnexion:hover {
+    background: var(--badge-danger);
+    border-color: var(--badge-danger);
+    color: var(--badge-danger-texte);
+}
+
+.auth-lien {
+    color: var(--badge-lien);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.auth-lien:hover {
+    text-decoration: underline;
+}
